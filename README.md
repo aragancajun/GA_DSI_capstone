@@ -1,2 +1,1 @@
-# GA_DSI_capstone
-
+# Bayesian Inference and the Blue Wave: Predicting the 2018 Midterm Elections
